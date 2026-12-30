@@ -5,6 +5,7 @@
   curveeditorpanel.cpp
   gamefiletreeview.cpp
   manipulator.cpp
+  matsyscontrols.cpp
   mdlpanel.cpp
   mdlpicker.cpp
   mdlsequencepicker.cpp
