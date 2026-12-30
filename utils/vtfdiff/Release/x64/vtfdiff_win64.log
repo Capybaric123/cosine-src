@@ -1,0 +1,5 @@
+﻿  memoverride.cpp
+  vtfdiff.cpp
+C:\dev\Cosine\src\utils\vtfdiff\vtfdiff.cpp(40,17): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  vtfdiff_win64.vcxproj -> C:\dev\Cosine\src\utils\vtfdiff\Release\x64\vtfdiff.exe
+  Publishing to ..\..\..\game\bin\x64

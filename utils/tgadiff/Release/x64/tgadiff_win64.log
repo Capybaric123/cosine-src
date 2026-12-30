@@ -1,0 +1,5 @@
+﻿  memoverride.cpp
+  tgadiff.cpp
+     Creating library .\Release\x64\tgadiff.lib and object .\Release\x64\tgadiff.exp
+  tgadiff_win64.vcxproj -> C:\dev\Cosine\src\utils\tgadiff\Release\x64\tgadiff.exe
+  Publishing to ..\..\..\game\bin\x64

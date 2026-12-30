@@ -1,0 +1,1 @@
+C:\dev\Cosine\src\utils\vtfdiff\Release\x64\vtfdiff.exe

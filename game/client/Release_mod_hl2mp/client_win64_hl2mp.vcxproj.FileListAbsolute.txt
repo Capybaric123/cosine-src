@@ -1,0 +1,1 @@
+C:\dev\Cosine\src\game\client\Release_mod_hl2mp\client.dll

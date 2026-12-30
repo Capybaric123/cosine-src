@@ -1,0 +1,72 @@
+﻿  boundbox.cpp
+  brushbsp.cpp
+  CollisionUtils.cpp
+  csg.cpp
+  cubemap.cpp
+  detail.cpp
+  detailObjects.cpp
+  disp_common.cpp
+  disp_ivp.cpp
+  disp_powerinfo.cpp
+  disp_vbsp.cpp
+  faces.cpp
+  glfile.cpp
+  ivp.cpp
+  leakfile.cpp
+  loadcmdline.cpp
+  lumpfiles.cpp
+  manifest.cpp
+  map.cpp
+  materialpatch.cpp
+  materialsub.cpp
+  memoverride.cpp
+  mstristrip.cpp
+  nodraw.cpp
+  normals.cpp
+C:\dev\Cosine\src\utils\vbsp\ivp.cpp(60,10): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\dev\Cosine\src\utils\vbsp\ivp.cpp(75,23): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\dev\Cosine\src\utils\vbsp\ivp.cpp(97,23): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\dev\Cosine\src\utils\vbsp\ivp.cpp(120,23): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\dev\Cosine\src\utils\vbsp\ivp.cpp(126,27): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  overlay.cpp
+  physdll.cpp
+C:\dev\Cosine\src\public\fgdlib\HelperInfo.h(83,12): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '../vbsp/manifest.cpp')
+  
+  portals.cpp
+C:\dev\Cosine\src\public\fgdlib\HelperInfo.h(83,12): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '../vbsp/map.cpp')
+  
+  prtfile.cpp
+C:\dev\Cosine\src\utils\vbsp\map.cpp(2498,32): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  ScratchPad3D.cpp
+  scratchpad_helpers.cpp
+  StaticProp.cpp
+  textures.cpp
+  tree.cpp
+  utilmatlib.cpp
+  vbsp.cpp
+  worldvertextransitionfixup.cpp
+  writebsp.cpp
+  zip_utils.cpp
+  bsplib.cpp
+  builddisp.cpp
+  ChunkFile.cpp
+  cmdlib.cpp
+  filesystem_helpers.cpp
+  filesystem_init.cpp
+C:\dev\Cosine\src\utils\vbsp\vbsp.cpp(1357,73): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\dev\Cosine\src\utils\vbsp\vbsp.cpp(1414,74): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  filesystem_tools.cpp
+  map_shared.cpp
+C:\dev\Cosine\src\public\ChunkFile.cpp(957,17): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\dev\Cosine\src\public\ChunkFile.cpp(967,12): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\dev\Cosine\src\public\ChunkFile.cpp(968,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  pacifier.cpp
+  polylib.cpp
+  scriplib.cpp
+  threads.cpp
+  tools_minidump.cpp
+     Creating library .\Release\x64\vbsp.lib and object .\Release\x64\vbsp.exp
+  vbsp_win64.vcxproj -> C:\dev\Cosine\src\utils\vbsp\Release\x64\vbsp.exe
+  Publishing to ..\..\..\game\bin\x64

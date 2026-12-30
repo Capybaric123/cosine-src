@@ -1,0 +1,6 @@
+C:\dev\Cosine\src\utils\common\cmdlib.cpp;C:\dev\Cosine\src\utils\vice\Release\x64\cmdlib.obj
+C:\dev\Cosine\src\public\filesystem_helpers.cpp;C:\dev\Cosine\src\utils\vice\Release\x64\filesystem_helpers.obj
+C:\dev\Cosine\src\public\filesystem_init.cpp;C:\dev\Cosine\src\utils\vice\Release\x64\filesystem_init.obj
+C:\dev\Cosine\src\utils\common\filesystem_tools.cpp;C:\dev\Cosine\src\utils\vice\Release\x64\filesystem_tools.obj
+C:\dev\Cosine\src\public\tier0\memoverride.cpp;C:\dev\Cosine\src\utils\vice\Release\x64\memoverride.obj
+C:\dev\Cosine\src\utils\vice\vice.cpp;C:\dev\Cosine\src\utils\vice\Release\x64\vice.obj
