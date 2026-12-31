@@ -20,6 +20,8 @@ After cloning the project just run the create solutions batch file and open the 
 
 Note: This counts the entire folder including the .vs folder that is not included in the actual git repo for the sake of fitting the project onto GitHub!
 
+_As of 30th of December 2026 the current project statistics is listed below._
+
 ```
     7422 text files.
     6620 unique files.
