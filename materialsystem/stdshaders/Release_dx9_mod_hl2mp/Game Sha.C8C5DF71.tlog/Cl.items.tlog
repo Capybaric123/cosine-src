@@ -1,6 +1,0 @@
-C:\dev\Cosine\src\materialsystem\stdshaders\BaseVSShader.cpp;C:\dev\Cosine\src\materialsystem\stdshaders\Release_dx9_mod_hl2mp\BaseVSShader.obj
-C:\dev\Cosine\src\materialsystem\stdshaders\example_model_dx9.cpp;C:\dev\Cosine\src\materialsystem\stdshaders\Release_dx9_mod_hl2mp\example_model_dx9.obj
-C:\dev\Cosine\src\materialsystem\stdshaders\example_model_dx9_helper.cpp;C:\dev\Cosine\src\materialsystem\stdshaders\Release_dx9_mod_hl2mp\example_model_dx9_helper.obj
-C:\dev\Cosine\src\public\tier0\memoverride.cpp;C:\dev\Cosine\src\materialsystem\stdshaders\Release_dx9_mod_hl2mp\memoverride.obj
-C:\dev\Cosine\src\materialsystem\stdshaders\sdk_bloom.cpp;C:\dev\Cosine\src\materialsystem\stdshaders\Release_dx9_mod_hl2mp\sdk_bloom.obj
-C:\dev\Cosine\src\materialsystem\stdshaders\sdk_screenspace_general.cpp;C:\dev\Cosine\src\materialsystem\stdshaders\Release_dx9_mod_hl2mp\sdk_screenspace_general.obj
