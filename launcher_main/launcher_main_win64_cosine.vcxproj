@@ -218,7 +218,7 @@
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ResourceCompile Include="launcher_main_mod_hl2mp.rc" />
+    <ResourceCompile Include="launcher_main_cosine.rc" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>

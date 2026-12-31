@@ -1,0 +1,1 @@
+C:\dev\Cosine\src\launcher_main\Release_cosine_win64\cosine_win64.exe

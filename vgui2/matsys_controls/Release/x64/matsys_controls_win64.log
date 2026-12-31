@@ -1,5 +1,4 @@
-﻿  QCGenerator.cpp
-  assetpicker.cpp
+﻿  assetpicker.cpp
   baseassetpicker.cpp
   colorpickerpanel.cpp
   curveeditorpanel.cpp
@@ -12,6 +11,7 @@
   picker.cpp
   potterywheelpanel.cpp
   proceduraltexturepanel.cpp
+  QCGenerator.cpp
   sequencepicker.cpp
   tgapreviewpanel.cpp
   vmtpanel.cpp

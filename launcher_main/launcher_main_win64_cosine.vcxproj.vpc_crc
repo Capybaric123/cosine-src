@@ -1,7 +1,7 @@
 [vpc crc file version 3]
 _.HOST_WIN64.HOST_WINDOWS.SOURCESDK.VS2022.WINDOWS_/vpcgame:cosine_
 PROJECT.launcher_main.GAME.cosine.PLATFORM.win64
-4aff26e9 launcher_main_cosine.vpc
+9a5e9eaf launcher_main_cosine.vpc
 da1b285d launcher_main.vpc
 e2b4bc24 ..\vpc_scripts\source_exe_base.vpc
 8ef6e028 ..\vpc_scripts\platform_dirs.vpc

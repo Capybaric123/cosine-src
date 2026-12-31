@@ -16,7 +16,7 @@ $Project "Launcher Main (COSINE)"
 {
     $Folder "Resource Files" [$WINDOWS]
     {
-        $File   "launcher_main_mod_hl2mp.rc"
+        $File   "launcher_main_cosine.rc"
         $File   "res\cosine.ico"
     }
 }

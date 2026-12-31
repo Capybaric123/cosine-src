@@ -22,7 +22,7 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup >
-    <ResourceCompile Include="launcher_main_mod_hl2mp.rc">
+    <ResourceCompile Include="launcher_main_cosine.rc">
       <Filter>Resource Files</Filter>
     </ResourceCompile>
   </ItemGroup>
