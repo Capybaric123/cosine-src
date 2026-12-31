@@ -3016,6 +3016,9 @@
     <ClCompile Include="..\shared\cosine\weapon_devphyscannon.cpp">
       <Filter>Source Files\COSINE</Filter>
     </ClCompile>
+    <ClCompile Include="..\shared\cosine\weapon_devpistol.cpp">
+      <Filter>Source Files\COSINE</Filter>
+    </ClCompile>
     <ClCompile Include="game_controls\basemodel_panel.cpp">
       <Filter>Source Files\game_controls</Filter>
     </ClCompile>
