@@ -3,10 +3,10 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 16
 #
 # Automatically generated solution:
-# devtools\bin\vpc /hl2mp /define:SOURCESDK +game /mksln games.sln 
+# devtools\bin\vpc /cosine /define:SOURCESDK +game +launcher_main +fgdlib /mksln games.sln 
 #
 #
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "client_win64_hl2mp", "game\client\client_win64_hl2mp.vcxproj", "{9FAF1D34-5CB8-FE30-8550-6B2D1235E43C}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "client_win64_cosine", "game\client\client_win64_cosine.vcxproj", "{6EAAB81A-7E41-10DA-218B-85595A08C2D5}"
 	ProjectSection(ProjectDependencies) = postProject
 		{B3B0E171-C7B1-7BE0-4D0E-2F4B370C6085} = {B3B0E171-C7B1-7BE0-4D0E-2F4B370C6085}
 		{828C3732-A756-0859-128C-EEE197D4D7D1} = {828C3732-A756-0859-128C-EEE197D4D7D1}
@@ -14,7 +14,7 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "client_win64_hl2mp", "game\
 		{35DD6437-BD06-AE5A-9B68-A3CEAF664928} = {35DD6437-BD06-AE5A-9B68-A3CEAF664928}
 	EndProjectSection
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "launcher_main_win64_hl2mp", "launcher_main\launcher_main_win64_hl2mp.vcxproj", "{CCE8E5A0-4F13-6478-E5EB-ABFBD1D53091}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "launcher_main_win64_cosine", "launcher_main\launcher_main_win64_cosine.vcxproj", "{78720570-DC3E-7F75-575D-D4259B984E0C}"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "mathlib_win64", "mathlib\mathlib_win64.vcxproj", "{B3B0E171-C7B1-7BE0-4D0E-2F4B370C6085}"
 EndProject
@@ -22,7 +22,7 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "matsys_controls_win64", "vg
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "raytrace_win64", "raytrace\raytrace_win64.vcxproj", "{A044B9B3-572B-23D3-5476-077522D12335}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "server_win64_hl2mp", "game\server\server_win64_hl2mp.vcxproj", "{AED1535C-DB87-D310-6832-5C01D38498A3}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "server_win64_cosine", "game\server\server_win64_cosine.vcxproj", "{DBAB475E-0A3B-C2E9-C7CD-E7AF1E0A3F22}"
 	ProjectSection(ProjectDependencies) = postProject
 		{B3B0E171-C7B1-7BE0-4D0E-2F4B370C6085} = {B3B0E171-C7B1-7BE0-4D0E-2F4B370C6085}
 		{ABFCC7A6-84D6-E359-05BF-BDC09C31002D} = {ABFCC7A6-84D6-E359-05BF-BDC09C31002D}
@@ -32,20 +32,22 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tier1_win64", "tier1\tier1_
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "vgui_controls_win64", "vgui2\vgui_controls\vgui_controls_win64.vcxproj", "{35DD6437-BD06-AE5A-9B68-A3CEAF664928}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "fgdlib_win64", "fgdlib\fgdlib_win64.vcxproj", "{C663E37A-E7E6-842D-215D-5819CF9A9E46}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|win64 = Debug|win64
 		Release|win64 = Release|win64
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{9FAF1D34-5CB8-FE30-8550-6B2D1235E43C}.Debug|win64.ActiveCfg = Debug|x64
-		{9FAF1D34-5CB8-FE30-8550-6B2D1235E43C}.Debug|win64.Build.0 = Debug|x64
-		{9FAF1D34-5CB8-FE30-8550-6B2D1235E43C}.Release|win64.ActiveCfg = Release|x64
-		{9FAF1D34-5CB8-FE30-8550-6B2D1235E43C}.Release|win64.Build.0 = Release|x64
-		{CCE8E5A0-4F13-6478-E5EB-ABFBD1D53091}.Debug|win64.ActiveCfg = Debug|x64
-		{CCE8E5A0-4F13-6478-E5EB-ABFBD1D53091}.Debug|win64.Build.0 = Debug|x64
-		{CCE8E5A0-4F13-6478-E5EB-ABFBD1D53091}.Release|win64.ActiveCfg = Release|x64
-		{CCE8E5A0-4F13-6478-E5EB-ABFBD1D53091}.Release|win64.Build.0 = Release|x64
+		{6EAAB81A-7E41-10DA-218B-85595A08C2D5}.Debug|win64.ActiveCfg = Debug|x64
+		{6EAAB81A-7E41-10DA-218B-85595A08C2D5}.Debug|win64.Build.0 = Debug|x64
+		{6EAAB81A-7E41-10DA-218B-85595A08C2D5}.Release|win64.ActiveCfg = Release|x64
+		{6EAAB81A-7E41-10DA-218B-85595A08C2D5}.Release|win64.Build.0 = Release|x64
+		{78720570-DC3E-7F75-575D-D4259B984E0C}.Debug|win64.ActiveCfg = Debug|x64
+		{78720570-DC3E-7F75-575D-D4259B984E0C}.Debug|win64.Build.0 = Debug|x64
+		{78720570-DC3E-7F75-575D-D4259B984E0C}.Release|win64.ActiveCfg = Release|x64
+		{78720570-DC3E-7F75-575D-D4259B984E0C}.Release|win64.Build.0 = Release|x64
 		{B3B0E171-C7B1-7BE0-4D0E-2F4B370C6085}.Debug|win64.ActiveCfg = Debug|x64
 		{B3B0E171-C7B1-7BE0-4D0E-2F4B370C6085}.Debug|win64.Build.0 = Debug|x64
 		{B3B0E171-C7B1-7BE0-4D0E-2F4B370C6085}.Release|win64.ActiveCfg = Release|x64
@@ -58,10 +60,10 @@ Global
 		{A044B9B3-572B-23D3-5476-077522D12335}.Debug|win64.Build.0 = Debug|x64
 		{A044B9B3-572B-23D3-5476-077522D12335}.Release|win64.ActiveCfg = Release|x64
 		{A044B9B3-572B-23D3-5476-077522D12335}.Release|win64.Build.0 = Release|x64
-		{AED1535C-DB87-D310-6832-5C01D38498A3}.Debug|win64.ActiveCfg = Debug|x64
-		{AED1535C-DB87-D310-6832-5C01D38498A3}.Debug|win64.Build.0 = Debug|x64
-		{AED1535C-DB87-D310-6832-5C01D38498A3}.Release|win64.ActiveCfg = Release|x64
-		{AED1535C-DB87-D310-6832-5C01D38498A3}.Release|win64.Build.0 = Release|x64
+		{DBAB475E-0A3B-C2E9-C7CD-E7AF1E0A3F22}.Debug|win64.ActiveCfg = Debug|x64
+		{DBAB475E-0A3B-C2E9-C7CD-E7AF1E0A3F22}.Debug|win64.Build.0 = Debug|x64
+		{DBAB475E-0A3B-C2E9-C7CD-E7AF1E0A3F22}.Release|win64.ActiveCfg = Release|x64
+		{DBAB475E-0A3B-C2E9-C7CD-E7AF1E0A3F22}.Release|win64.Build.0 = Release|x64
 		{ABFCC7A6-84D6-E359-05BF-BDC09C31002D}.Debug|win64.ActiveCfg = Debug|x64
 		{ABFCC7A6-84D6-E359-05BF-BDC09C31002D}.Debug|win64.Build.0 = Debug|x64
 		{ABFCC7A6-84D6-E359-05BF-BDC09C31002D}.Release|win64.ActiveCfg = Release|x64
@@ -70,6 +72,10 @@ Global
 		{35DD6437-BD06-AE5A-9B68-A3CEAF664928}.Debug|win64.Build.0 = Debug|x64
 		{35DD6437-BD06-AE5A-9B68-A3CEAF664928}.Release|win64.ActiveCfg = Release|x64
 		{35DD6437-BD06-AE5A-9B68-A3CEAF664928}.Release|win64.Build.0 = Release|x64
+		{C663E37A-E7E6-842D-215D-5819CF9A9E46}.Debug|win64.ActiveCfg = Debug|x64
+		{C663E37A-E7E6-842D-215D-5819CF9A9E46}.Debug|win64.Build.0 = Debug|x64
+		{C663E37A-E7E6-842D-215D-5819CF9A9E46}.Release|win64.ActiveCfg = Release|x64
+		{C663E37A-E7E6-842D-215D-5819CF9A9E46}.Release|win64.Build.0 = Release|x64
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

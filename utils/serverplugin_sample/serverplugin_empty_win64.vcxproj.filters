@@ -91,6 +91,9 @@
     </ClInclude>
   </ItemGroup>
   <ItemGroup >
+    <ClCompile Include="..\..\common\debug_dll_check.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="..\..\public\tier0\memoverride.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>

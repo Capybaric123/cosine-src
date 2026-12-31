@@ -379,6 +379,9 @@
     <ClCompile Include="..\..\public\BSPTreeData.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="..\..\common\debug_dll_check.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="..\..\public\disp_common.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>

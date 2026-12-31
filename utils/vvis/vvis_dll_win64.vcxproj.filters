@@ -148,6 +148,9 @@
     <ClCompile Include="..\..\public\collisionutils.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="..\..\common\debug_dll_check.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="..\..\public\filesystem_helpers.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
