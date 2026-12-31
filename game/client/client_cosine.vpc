@@ -184,6 +184,7 @@ $Project "Client (COSINE)"
 			$File		"$SRCDIR\game\shared\cosine\weapon_dev_357.cpp"
 			$File		"$SRCDIR\game\shared\cosine\weapon_devphyscannon.cpp"
 			$File		"$SRCDIR\game\shared\cosine\weapon_devphyscannon.h"
+			$File		"$SRCDIR\game\shared\cosine\weapon_devpistol.cpp"
 		}
 	}
 }

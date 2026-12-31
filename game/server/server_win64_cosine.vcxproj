@@ -1336,6 +1336,7 @@
     <ClCompile Include="world.cpp" />
     <ClCompile Include="..\shared\cosine\weapon_dev_357.cpp" />
     <ClCompile Include="..\shared\cosine\weapon_devphyscannon.cpp" />
+    <ClCompile Include="..\shared\cosine\weapon_devpistol.cpp" />
     <ClCompile Include="hl2\ai_allymanager.cpp" />
     <ClCompile Include="hl2\ai_behavior_actbusy.cpp" />
     <ClCompile Include="hl2\ai_behavior_functank.cpp" />

@@ -3172,6 +3172,9 @@
     <ClCompile Include="..\shared\cosine\weapon_devphyscannon.cpp">
       <Filter>Source Files\COSINE</Filter>
     </ClCompile>
+    <ClCompile Include="..\shared\cosine\weapon_devpistol.cpp">
+      <Filter>Source Files\COSINE</Filter>
+    </ClCompile>
     <ClCompile Include="hl2\ai_allymanager.cpp">
       <Filter>Source Files\HL2 DLL</Filter>
     </ClCompile>

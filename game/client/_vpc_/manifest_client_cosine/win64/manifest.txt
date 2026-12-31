@@ -2114,6 +2114,12 @@ Release output file:    C:\dev\Cosine\src\game\shared\cosine\weapon_devphyscanno
 Containing unity file:  
 PCH file:               cbase.h
 
+Source file:            C:\dev\Cosine\src\game\shared\cosine\weapon_devpistol.cpp
+Debug output file:      C:\dev\Cosine\src\game\shared\cosine\weapon_devpistol.cpp
+Release output file:    C:\dev\Cosine\src\game\shared\cosine\weapon_devpistol.cpp
+Containing unity file:  
+PCH file:               cbase.h
+
 Source file:            C:\dev\Cosine\src\game\client\game_controls\basemodel_panel.cpp
 Debug output file:      C:\dev\Cosine\src\game\client\game_controls\basemodel_panel.cpp
 Release output file:    C:\dev\Cosine\src\game\client\game_controls\basemodel_panel.cpp

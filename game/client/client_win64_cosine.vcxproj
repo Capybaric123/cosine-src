@@ -1301,6 +1301,7 @@
     <ClCompile Include="WorldDimsProxy.cpp" />
     <ClCompile Include="..\shared\cosine\weapon_dev_357.cpp" />
     <ClCompile Include="..\shared\cosine\weapon_devphyscannon.cpp" />
+    <ClCompile Include="..\shared\cosine\weapon_devpistol.cpp" />
     <ClCompile Include="game_controls\basemodel_panel.cpp" />
     <ClCompile Include="game_controls\basemodelpanel.cpp" />
     <ClCompile Include="game_controls\baseviewport.cpp" />

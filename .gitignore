@@ -552,3 +552,9 @@ Mkfile.old
 
 # debug information files
 *.dwo
+
+# End of C ---------------------------------------
+
+**/Release_cosine/**
+**/Debug_cosine_win64/**
+**/Release_cosine_win64/**
