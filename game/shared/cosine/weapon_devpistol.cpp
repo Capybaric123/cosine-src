@@ -15,9 +15,10 @@
 #endif
 
 #include "weapon_hl2mpbasehlmpcombatweapon.h"
+#include "weapon_hl2mpbase_machinegun.h"
 
-#define	PISTOL_FASTEST_REFIRE_TIME		0.1f
-#define	PISTOL_FASTEST_DRY_REFIRE_TIME	0.2f
+#define	PISTOL_FASTEST_REFIRE_TIME		0.0f
+#define	PISTOL_FASTEST_DRY_REFIRE_TIME	0.0f
 
 #define	PISTOL_ACCURACY_SHOT_PENALTY_TIME		0.2f	// Applied amount of time each shot adds to the time we must recover from
 #define	PISTOL_ACCURACY_MAXIMUM_PENALTY_TIME	1.5f	// Maximum penalty to deal out
@@ -30,7 +31,7 @@
 // CWeaponDevPistol
 //-----------------------------------------------------------------------------
 
-class CWeaponDevPistol : public CBaseHL2MPCombatWeapon
+class CWeaponDevPistol : public CHL2MPMachineGun // CBaseHL2MPCombatWeapon
 {
 public:
 	DECLARE_CLASS(CWeaponDevPistol, CBaseHL2MPCombatWeapon);
@@ -82,7 +83,7 @@ public:
 
 	virtual float GetFireRate(void)
 	{
-		return 0.5f;
+		return 0.025f;
 	}
 
 #ifndef CLIENT_DLL
@@ -187,7 +188,7 @@ void CWeaponDevPistol::DryFire(void)
 //-----------------------------------------------------------------------------
 void CWeaponDevPistol::PrimaryAttack(void)
 {
-	if ((gpGlobals->curtime - m_flLastAttackTime) > 0.5f)
+	if ((gpGlobals->curtime - m_flLastAttackTime) > 0.01f)
 	{
 		m_nNumShotsFired = 0;
 	}
@@ -197,7 +198,7 @@ void CWeaponDevPistol::PrimaryAttack(void)
 	}
 
 	m_flLastAttackTime = gpGlobals->curtime;
-	m_flSoonestPrimaryAttack = gpGlobals->curtime + PISTOL_FASTEST_REFIRE_TIME;
+	m_flSoonestPrimaryAttack = gpGlobals->curtime + GetFireRate();
 
 	CBasePlayer* pOwner = ToBasePlayer(GetOwner());
 
